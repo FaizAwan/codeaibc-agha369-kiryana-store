@@ -1,2 +1,5 @@
-# codeaibc-agha369-kiryana-store
-kiryana-store by Muhammad Masna
+# kiryana-store
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/kiryana-store/
